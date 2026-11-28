@@ -1,4 +1,4 @@
-John Wainaina – Professional Portfolio
+JOVIXA – Professional Portfolio
 
 A modern, responsive personal portfolio showcasing my web design and development skills, projects and professional background.
 
