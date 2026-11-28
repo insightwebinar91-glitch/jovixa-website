@@ -32,7 +32,7 @@ Project Structure
 
 Live Portfolio
 
-https://johnwainaina-portfolio.netlify.app/
+https://jovixa.netlify.app/
 
 GitHub Profile
 
