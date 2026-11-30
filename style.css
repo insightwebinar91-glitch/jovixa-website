@@ -277,7 +277,7 @@ p {
             rgba(9, 23, 47, 0.66) 48%,
             rgba(9, 23, 47, 0.28) 100%
         ),
-        url("images/Hero-background.jpg");
+        url("Hero-background.jpg");
 
     background-size: cover;
     background-position: center;
